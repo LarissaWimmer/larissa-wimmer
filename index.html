@@ -12,7 +12,7 @@
 :root{--card:#070D15;--text:#F1F5F9;--head:linear-gradient(90deg,#309fe4,#2a80cf);--line:linear-gradient(135deg,#309fe4,#194aa5);--grad:linear-gradient(90deg,#309fe4 0%,#194aa5 30%);--l:1.5rem;--m:1rem;--s:.85rem}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;color-scheme:dark}
-body{background:#000;color:var(--text);font:400 var(--m)/1.6 Poppins,system-ui,sans-serif;hyphens:none;overflow-wrap:break-word;border-top:3px solid #309fe4}
+body{background:#000;color:var(--text);font:400 var(--m)/1.6 Poppins,system-ui,sans-serif;hyphens:none;overflow-wrap:break-word;border:0}
 .wrap{max-width:68rem;margin:0 auto;padding:16px}
 h1,h2,h3{text-wrap:balance;line-height:1.35}
 h1,h2{font-size:var(--l);font-weight:700}
@@ -67,6 +67,9 @@ section:not(#projekte) h2{margin-bottom:96px}
 .row{padding:96px 0;margin-bottom:32px}
 @media(max-width:759px){.hero{background:radial-gradient(ellipse 70% 24% at 50% 24%,rgba(48,159,228,.24),transparent 100%),#05080F}.photo{-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}.row{padding:64px 0;margin-bottom:24px}}
 footer{padding:14px 24px;background:radial-gradient(ellipse 34% 100% at 30% 50%,rgba(48,159,228,.18),transparent 100%),linear-gradient(90deg,#03040A,#070E16)}
+#projekte h2{margin:24px 0 0}
+#projekte .row:first-of-type{padding-top:40px}
+footer{text-align:left;padding-left:max(24px,calc((100% - 68rem)/2 + 24px))}
 </style>
 </head>
 <body>
